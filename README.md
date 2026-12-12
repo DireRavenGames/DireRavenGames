@@ -14,7 +14,7 @@
 ## 🎨 Pixel Art Showcase
 
 <p align="center">
-  <img src="https://github.com/DireRavenGames/assets/blob/main/images/NOA_CLINGY_CURSOR_PACK.png?raw=true" width="480"/>
+  <img src="https://img.itch.zone/aW1nLzI2NzkwNTU2LnBuZw==/347x500/MIklkw.png" width="480"/>
 </p>
 
 
